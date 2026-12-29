@@ -1,0 +1,1 @@
+Compares active crontab entries against a baseline from env vars, formatting summary counts for Markdown tables with line-buffered output.
